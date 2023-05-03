@@ -44,6 +44,50 @@
 
 *Posteriormente iremos verificar o cep no endpoint (api/internal/getendereco/{cep})*
 
+![image](https://user-images.githubusercontent.com/124386955/235983098-12b1d378-29e0-4c3f-b721-620573062d3b.png)
+
+*Posteriormente iremos verificar o cep no endpoint (api/internal/getendereco/{cep})
+
+![image](https://user-images.githubusercontent.com/124386955/235983173-edf344d2-68f3-4935-96b9-bc7b1701292c.png)
+
+
+*1.6 Iremos adicionar os dados de instalação ao json de validação de projeto*
+*1.7 Iremos adicionar os dados do cliente ao json de validação de projeto*
+*1.8  Iremos adicionar os dados ddo Anexo VII ao json de validação de projeto*
+*1.9 Iremos adicionar os dados de instalação ao json de validação de projeto*
+*1.10 Iremos adicionar os dados de geração ao json de validação de projeto*
+*1.11 Iremos adicionar os dados do beneficiario ao json de validação de projeto*
+
+## 1.12 Confirmar Envio do Pedido
+
+*Nesse momento será apresentado a tela para confirmação do pedido que irá realizar posts nos endpoints: (/api/criarProjeto/validarprojeto)*
+
+![image](https://user-images.githubusercontent.com/124386955/235983880-a42b3fb4-44d5-45e0-a705-9a2d2ff91788.png)
+
+*Depois iremos bater no endpoint (/api/criarprojeto)*
+
+![image](https://user-images.githubusercontent.com/124386955/235984852-8f5723b4-5141-47de-a936-9d115b2b4d1b.png)
+
+
+## 1.13 Anexar Arquivos
+
+*Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
+
+![image](https://user-images.githubusercontent.com/124386955/235984999-3fb81715-a38b-4a7b-8788-410b89b36e9e.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985031-2c6dddeb-373d-41c1-8660-655ad04b3d19.png)
+
+
+![image](https://user-images.githubusercontent.com/124386955/235985063-1e80adb8-27a1-4b79-9882-cadfb50fd812.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985100-95e39a26-945d-4c51-9f30-dfdcc7fd2736.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985130-0d662db6-82cf-4a83-a747-ab6fc9493159.png)
+
+
+
+
+
 
 
 
