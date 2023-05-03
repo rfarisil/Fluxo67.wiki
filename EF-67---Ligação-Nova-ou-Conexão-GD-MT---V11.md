@@ -1,6 +1,55 @@
 
 ![cópia-banner-com logos](https://user-images.githubusercontent.com/124386955/217050140-21f92826-3ebc-4b1c-8bd0-d3272a57c511.png)
 
+## 1.2 Escolher Serviço
+
+*O frontend irá selecionar o serviço que deseja realizar, neste caso será alimentado o json com a informação: "cd_Classificacao":67*
+
+## 1.3 Deseja Realizar Orçamento Estimado?
+
+*Após selecionar o tipo de atividade, terá um radio buton para escolher entre os tipos de orçamentos. Caso o projetista escolha Orçamento Estimado, será redirecionado a outro site [A DEFINIR]*
+
+## 1.4 Escolher Entre Ligação Nova ou Conexão
+
+*Iremos consultar o endpoint:*
+*(/api/criarprojeto/consultartipodemedicao?codigoPadrao={codigoPadrao}&tensaoMedicao={tensaoMedicao}&capacidadeTransformacao={capacidadeTransformacao})*
+
+![image](https://user-images.githubusercontent.com/124386955/235940297-158a39ac-30e5-42d3-a47e-c4a2e3258015.png)
+
+*Na sequência iremos consultar o numero de instalação no endpoint (/api/instalacao/numero/{numeroInstalacao}):*
+
+![image](https://user-images.githubusercontent.com/124386955/235940392-d1d11502-81c8-4b2a-9d6b-b2fea7f00c83.png)
+
+*Também o número prévio da atividade da atividade no endpoint (/api/criarprojeto/consultardadosprojetoprevio?numeroAtividadeProjetoPrevio={numeroAtividadeProjetoPrevio}):*
+
+![image](https://user-images.githubusercontent.com/124386955/235940516-aa0520ea-368e-48fc-b3df-9e019fc96fa7.png)
+
+*Posteriormente iremos validar a atividade econômica no endpoint (/api/criarprojeto/consultaratividadeeconomica)*
+
+![image](https://user-images.githubusercontent.com/124386955/235940639-b2a3b8c5-8e7c-4c3d-bb3c-0c7d04c01dbe.png)
+
+*E na sequência sua natureza jurídica no endpoint (/api/criarprojeto/consultarnaturezajuridica)*
+
+![image](https://user-images.githubusercontent.com/124386955/235940731-9361d508-cb9c-4018-9340-5278e9591407.png)
+
+## 1.5 Necessária Aprovação Prévia de Projeto?
+
+*Nesta etapa de aprovação prévia de projeto, após passar pelo cadastro reduzido e anexos, será iniciado um protocolo, número de atividade e nota de serviço*
+
+## 1.6 Informar Dados da Instalação
+
+*Iremos informar os dados do cliente, iniciando pelo endpoint (/api/parceironegocio/consultar/{documento}/{tipodocumento}) para validar o tipo de documento e se o mesmo está válido*
+
+![image](https://user-images.githubusercontent.com/124386955/235941309-c4349a18-ced9-490a-997e-5becf7222b05.png)
+
+*Posteriormente iremos verificar o cep no endpoint (api/internal/getendereco/{cep})*
+
+
+
+
+
+
+
 
 
 
