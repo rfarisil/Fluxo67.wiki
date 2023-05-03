@@ -84,6 +84,76 @@
 
 ![image](https://user-images.githubusercontent.com/124386955/235985130-0d662db6-82cf-4a83-a747-ab6fc9493159.png)
 
+![image](https://user-images.githubusercontent.com/124386955/235985266-29c9237f-f0b4-4433-912f-8cc54d11a6c4.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985300-b7345102-babe-46d9-96a8-7f4c637110df.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985323-595bfcff-0a1e-41b5-af2f-9a51c36c1d31.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985360-21b24266-ee2b-43c9-95ed-5616d352d543.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985400-52d0c4bb-7028-4a04-a16d-a90a469ae19b.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985432-d77f3eef-ddc8-4d2c-acc4-94f5fff57ef2.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985475-06d3541d-733e-48e7-abef-94a1019e6cb6.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985507-144ac366-614e-4fea-99d5-bd800c45d057.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985534-285724b3-ad6e-496e-9c88-55dd22bbfe1d.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985553-b436d470-1f1c-4352-a7fd-c39b5bc78690.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985578-a247059a-365b-45a6-a59f-180536ce4960.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985616-9880cc1b-2fcf-46b7-82d4-c8886c0358f0.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985655-7ab01580-01ad-4157-9388-1e0f5f7d34e2.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985694-c4a2edec-dd83-4b7a-b8c5-e470d21170c0.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985732-ed6a7709-c094-4579-9572-27ec53a93d0c.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985748-77a47f7f-247a-43c4-a0bc-b4d83abb4fe1.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985772-934a362a-0fee-4233-997b-fd0a22da29b6.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985796-8451bd8e-f17a-49f5-a57d-cb03c9890dd4.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985831-9b865060-5367-441f-af92-3d8e3bfff923.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985857-b0e99884-4711-4bdb-90ca-e7109ea46a4a.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985882-7f91dba1-3f79-44fc-9265-c43f0e0a10f3.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985911-ea4d8dea-ff5b-4f71-8f13-973bb34ff882.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985938-327830da-9115-42f7-b630-aeca4fe4d1b5.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985957-d23eec60-054c-495e-b622-6f10210f8d7d.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235985993-bdff08d8-68db-45c4-af17-1cf0da2786ad.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986027-43057001-7789-494b-bb9c-ad8f6566deda.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986064-464ab5f5-aad8-4039-8ab7-f5c1c1437c8e.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986086-75836264-0bcb-4941-ae79-63b325bc6ec6.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986112-76caf752-ed0c-4e2f-a802-40a564bf8d4f.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986139-7b0ff821-c6a4-4137-bcee-69001023c4fb.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986168-ef3e10f5-8ec6-4f0d-8f3b-f11cfdda7c90.png)
+
+![image](https://user-images.githubusercontent.com/124386955/235986193-6dac90f5-4954-4822-b654-0a4cf0e94537.png)
+
+
+*Após os anexos serem adicionados, devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={codigoProjeto})*
+
+![image](https://user-images.githubusercontent.com/124386955/235986266-9f5fbb8f-fc52-4b30-95ae-1c2a9a7f5127.png)
+
+
 
 
 
